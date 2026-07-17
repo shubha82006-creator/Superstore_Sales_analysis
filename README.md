@@ -67,7 +67,7 @@ The project includes:
 
 ---
 
-## 📷 Output Visualizations
+##  Output Visualizations
 
 ### Sales by Category
 
